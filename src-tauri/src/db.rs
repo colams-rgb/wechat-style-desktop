@@ -1,5 +1,5 @@
 use rusqlite::{params, Connection, Result};
-use tauri::AppHandle;
+use tauri::{AppHandle, Manager};
 use std::path::PathBuf;
 
 pub struct Database {

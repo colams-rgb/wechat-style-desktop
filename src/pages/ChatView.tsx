@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Search } from 'lucide-react';
-import ContactList from './ContactList';
-import ChatArea from './ChatArea';
+import ContactList from './chat/ContactList';
+import ChatArea from './chat/ChatArea';
 import { cn } from '@/lib/utils';
 
 export default function ChatView() {
@@ -9,7 +9,7 @@ export default function ChatView() {
 
   return (
     <div className={cn(
-      'flex h-full',
+      'flex h-full overflow-hidden',
       'bg-white dark:bg-gray-900'
     )}>
       <div className={cn(

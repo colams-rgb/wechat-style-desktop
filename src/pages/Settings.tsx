@@ -62,7 +62,7 @@ export default function Settings() {
   ];
 
   return (
-    <div className="flex-1 flex flex-col bg-white dark:bg-gray-900">
+    <div className="flex-1 flex flex-col h-full overflow-hidden bg-white dark:bg-gray-900">
       <div className="h-14 flex items-center px-6 border-b border-wechat-border dark:border-wechat-borderDark">
         <h1 className="text-lg font-semibold text-gray-900 dark:text-gray-100">系统设置</h1>
       </div>

@@ -116,7 +116,7 @@ export default function MenuManagement() {
   };
 
   return (
-    <div className="flex-1 flex flex-col bg-white dark:bg-gray-900">
+    <div className="flex-1 flex flex-col h-full overflow-hidden bg-white dark:bg-gray-900">
       <div className="h-14 flex items-center justify-between px-6 border-b border-wechat-border dark:border-wechat-borderDark">
         <h1 className="text-lg font-semibold text-gray-900 dark:text-gray-100">菜单管理</h1>
         <button
